@@ -3,6 +3,6 @@
       "target": {
         "namespace": "android_app",
         "package_name": "io.github.ariefhusein.twa",
-        "sha256_cert_fingerprints": ["66:32:0F:B3:4A:76:0A:31:BB:3D:2F:CD:20:A4:07:9D:4A:97:53:4A:23:BB:96:71:E7:A6:64:27:F2:01:8F:09"]
+        "sha256_cert_fingerprints": ["66:32:0F:B3:4A:76:0A:31:BB:3D:2F:CD:20:A4:07:9D:4A:97:53:4A:23:BB:96:71:E7:A6:64:27:F2:01:8F:09", "DB:A4:1F:AC:CE:BC:24:86:96:43:2D:14:E7:32:78:FB:EA:BF:0C:A8:12:26:EB:CF:FC:A1:DB:B4:06:DD:33:08"]
       }
     }]
