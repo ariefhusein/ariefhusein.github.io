@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>Dokter Hub: Jadwal Jaga</title>
+<meta name="description" content="Jadwal jaga dokter dalam satu kalender. Admin menyusun, dokter melihat lewat link WhatsApp.">
+<meta name="theme-color" content="#ffffff">
+<meta property="og:title" content="Dokter Hub: Jadwal Jaga">
+<meta property="og:description" content="Ketuk untuk membuka jadwal jaga dokter.">
+<meta property="og:image" content="https://ariefhusein.github.io/dokter-hub/ikon-512.png">
+<meta property="og:url" content="https://ariefhusein.github.io/dokter-hub/">
+<meta name="apple-mobile-web-app-title" content="Dokter Hub">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="ikon-192.png">
+<link rel="apple-touch-icon" href="ikon-180.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><path id="dhL" d="M18 5H26V26H5V18H18Z" fill="#00c25c" stroke="#00c25c" stroke-width="3" stroke-linejoin="round"/></defs></svg>
+<div id="app"><noscript>Aktifkan JavaScript untuk membuka jadwal.</noscript></div>
+<nav id="nav" hidden aria-label="Menu utama"><div class="in" id="nv"></div></nav>
+<dialog id="dlg" aria-label="Rincian"></dialog>
+<input type="file" id="berkas" accept=".json,application/json" hidden aria-label="File cadangan">
+<div id="toast" role="status"></div>
+<div id="dhSplash" aria-label="Membuka Dokter Hub">
+  <div class="sp-aurora" aria-hidden="true"></div>
+  <div class="sp-inner">
+    <div class="sp-pulse">
+      <div class="sp-ring" aria-hidden="true"></div>
+      <div class="sp-ring2" aria-hidden="true"></div>
+      <span class="sp-spark sp-s1"></span><span class="sp-spark b sp-s2"></span><span class="sp-spark b sp-s3"></span><span class="sp-spark sp-s4"></span>
+      <div class="sp-logo">
+        <svg viewBox="0 0 60 60" aria-hidden="true">
+          <g class="sp-arm sp-tl"><path d="M18 5H26V26H5V18H18Z" fill="#00c25c" stroke="#00c25c" stroke-width="3" stroke-linejoin="round"/></g>
+          <g class="sp-arm sp-tr"><g transform="translate(60,0) scale(-1,1)"><path d="M18 5H26V26H5V18H18Z" fill="#00c25c" stroke="#00c25c" stroke-width="3" stroke-linejoin="round"/></g></g>
+          <g class="sp-arm sp-bl"><g transform="translate(0,60) scale(1,-1)"><path d="M18 5H26V26H5V18H18Z" fill="#00c25c" stroke="#00c25c" stroke-width="3" stroke-linejoin="round"/></g></g>
+          <g class="sp-arm sp-br"><g transform="translate(60,60) scale(-1,-1)"><path d="M18 5H26V26H5V18H18Z" fill="#00c25c" stroke="#00c25c" stroke-width="3" stroke-linejoin="round"/></g></g>
+        </svg>
+      </div>
+    </div>
+    <div class="sp-doc-stage" id="spDocStage">
+      <div class="sp-doc-sh" aria-hidden="true"></div>
+      <div class="sp-doc-tilt" id="spDocTilt">
+        <div class="sp-doc-wrap">
+          <img class="sp-doc-img" src="dokter.webp" width="186" height="228" alt="">
+        </div>
+      </div>
+    </div>
+    <p class="sp-title">Dokter Hub</p>
+    <p class="sp-sub">Jadwal Jaga Dokter<br>RS &amp; Klinik</p>
+    <div class="sp-dots" aria-hidden="true"><i></i><i></i><i></i></div>
+    <button type="button" class="sp-skip" id="spSkipBtn">Masuk Sekarang</button>
+  </div>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
